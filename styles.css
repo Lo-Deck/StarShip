@@ -1,0 +1,76 @@
+:root{
+
+
+  /*COLORS*/
+
+  --orange: hsl(26, 100%, 55%);
+  --paleOrange: hsl(25, 100%, 94%);
+  --veryDarkBlue: hsl(220, 13%, 13%);
+  --darkGrayishBlue: hsl(219, 9%, 45%);
+  --grayishBlue: hsl(220, 14%, 75%);
+  --lightGrayishBlue: hsl(223, 64%, 98%);
+
+
+  /*SIZES*/
+
+  --width-mobile: 20.4375rem;
+  --width-mobile-375px: 23.4375rem;
+  --width-desktop: 69.375rem;
+
+}
+
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  min-height: 100vh; 
+  display: grid;
+  justify-content: center;
+  align-content: start;
+  font-size: 1rem;
+}
+
+canvas{
+
+  /* width: 700px;
+  height: 500px; */
+
+  width: 1000px;
+  height: 700px;
+
+  margin-top: 2rem;
+
+  border: 1px solid red;
+  
+}
+
+
+img{
+  display: none;
+}
+
+
+
+.container-input{
+
+  display: flex;
+
+  justify-content: space-between;
+  column-gap: 1rem;
+
+}
+
+label{
+
+  /* display: inline; */
+
+}
+
+input[type="range"]{
+
+  display: block;
+
+}
